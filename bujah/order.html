@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order — BUJAH</title>
+<meta name="description" content="Place your order for BUJAH gaming accessories — pick your gear, set quantities, and check out.">
+<link rel="icon" href="images/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <img src="images/logo.svg" alt="BUJAH logo" class="logo-mark">
+      BUJAH
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="order.html">Order</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" style="padding: 60px 0 0;">
+  <div class="hero-inner" style="grid-template-columns: 1fr; padding-bottom: 50px;">
+    <div>
+      <div class="eyebrow">Checkout</div>
+      <h1>Place your <span class="accent">order</span>.</h1>
+      <p>Pick your gear, set quantities, and fill in your delivery details. Prices in TZS.</p>
+    </div>
+  </div>
+  <div class="edge-cut"></div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <form id="order-form">
+      <div class="order-layout">
+
+        <!-- LEFT: product picker + customer details -->
+        <div>
+          <div class="section-head">
+            <div class="eyebrow">Step 1</div>
+            <h2>Choose Your Gear</h2>
+          </div>
+
+          <div class="order-items">
+
+            <div class="order-item" data-price="85000" data-name="BUJAH Strike Headset">
+              <div class="order-item-thumb"><img src="images/photos/headset.jpg" alt="BUJAH Strike Headset" onerror="this.onerror=null;this.src='images/product-headset.svg';"></div>
+              <div class="order-item-info">
+                <h3>BUJAH MESSI Headset</h3>
+                <p class="order-item-price">85,000 TZS</p>
+              </div>
+              <div class="qty-control">
+                <button type="button" class="qty-btn" data-action="dec">&minus;</button>
+                <input type="number" class="qty-input" value="0" min="0" max="20" readonly>
+                <button type="button" class="qty-btn" data-action="inc">+</button>
+              </div>
+            </div>
+
+            <div class="order-item" data-price="62000" data-name="BUJAH Vector Mouse">
+              <div class="order-item-thumb"><img src="images/photos/mouse.jpg" alt="BUJAH Vector Mouse" onerror="this.onerror=null;this.src='images/product-mouse.svg';"></div>
+              <div class="order-item-info">
+                <h3>BUJAH Vector Mouse</h3>
+                <p class="order-item-price">62,000 TZS</p>
+              </div>
+              <div class="qty-control">
+                <button type="button" class="qty-btn" data-action="dec">&minus;</button>
+                <input type="number" class="qty-input" value="0" min="0" max="20" readonly>
+                <button type="button" class="qty-btn" data-action="inc">+</button>
+              </div>
+            </div>
+
+            <div class="order-item" data-price="120000" data-name="BUJAH Ignite Keyboard">
+              <div class="order-item-thumb"><img src="images/photos/keyboard.jpg" alt="BUJAH Ignite Keyboard" onerror="this.onerror=null;this.src='images/product-keyboard.svg';"></div>
+              <div class="order-item-info">
+                <h3>BUJAH PIRLO Keyboard</h3>
+                <p class="order-item-price">120,000 TZS</p>
+              </div>
+              <div class="qty-control">
+                <button type="button" class="qty-btn" data-action="dec">&minus;</button>
+                <input type="number" class="qty-input" value="0" min="0" max="20" readonly>
+                <button type="button" class="qty-btn" data-action="inc">+</button>
+              </div>
+            </div>
+
+            <div class="order-item" data-price="95000" data-name="BUJAH Surge Controller">
+              <div class="order-item-thumb"><img src="images/photos/controller.jpg" alt="BUJAH Surge Controller" onerror="this.onerror=null;this.src='images/product-controller.svg';"></div>
+              <div class="order-item-info">
+                <h3>BUJAH Surge Controller</h3>
+                <p class="order-item-price">95,000 TZS</p>
+              </div>
+              <div class="qty-control">
+                <button type="button" class="qty-btn" data-action="dec">&minus;</button>
+                <input type="number" class="qty-input" value="0" min="0" max="20" readonly>
+                <button type="button" class="qty-btn" data-action="inc">+</button>
+              </div>
+            </div>
+
+            <div class="order-item" data-price="28000" data-name="BUJAH Field Mousepad">
+              <div class="order-item-thumb"><img src="images/photos/mousepad.jpg" alt="BUJAH Field Mousepad" onerror="this.onerror=null;this.src='images/product-mousepad.svg';"></div>
+              <div class="order-item-info">
+                <h3>BUJAH Field Mousepad</h3>
+                <p class="order-item-price">28,000 TZS</p>
+              </div>
+              <div class="qty-control">
+                <button type="button" class="qty-btn" data-action="dec">&minus;</button>
+                <input type="number" class="qty-input" value="0" min="0" max="20" readonly>
+                <button type="button" class="qty-btn" data-action="inc">+</button>
+              </div>
+            </div>
+
+            <div class="order-item" data-price="110000" data-name="BUJAH Broadcast Mic">
+              <div class="order-item-thumb"><img src="images/photos/mic.jpg" alt="BUJAH Broadcast Mic" onerror="this.onerror=null;this.src='images/product-mic.svg';"></div>
+              <div class="order-item-info">
+                <h3>BUJAH Broadcast Mic</h3>
+                <p class="order-item-price">110,000 TZS</p>
+              </div>
+              <div class="qty-control">
+                <button type="button" class="qty-btn" data-action="dec">&minus;</button>
+                <input type="number" class="qty-input" value="0" min="0" max="20" readonly>
+                <button type="button" class="qty-btn" data-action="inc">+</button>
+              </div>
+            </div>
+
+            <div class="order-item" data-price="260000" data-name="BUJAH Throne Chair">
+              <div class="order-item-thumb"><img src="images/photos/chair.jpg" alt="BUJAH Throne Gaming Chair" onerror="this.onerror=null;this.src='images/product-headset.svg';"></div>
+              <div class="order-item-info">
+                <h3>BUJAH Throne Chair</h3>
+                <p class="order-item-price">260,000 TZS</p>
+              </div>
+              <div class="qty-control">
+                <button type="button" class="qty-btn" data-action="dec">&minus;</button>
+                <input type="number" class="qty-input" value="0" min="0" max="20" readonly>
+                <button type="button" class="qty-btn" data-action="inc">+</button>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="section-head" style="margin-top:56px;">
+            <div class="eyebrow">Step 2</div>
+            <h2>Delivery Details</h2>
+          </div>
+
+          <div>
+            <div class="form-row">
+              <div>
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required placeholder="Your name">
+              </div>
+              <div>
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required placeholder="+255 7xx xxx xxx">
+              </div>
+            </div>
+            <div style="margin-top:16px;">
+              <label for="address">Delivery Address</label>
+              <input type="text" id="address" name="address" required placeholder="Street, ward, city">
+            </div>
+            <div class="form-row" style="margin-top:16px;">
+              <div>
+                <label for="city">City</label>
+                <input type="text" id="city" name="city" required placeholder="e.g. Arusha">
+              </div>
+              <div>
+                <label for="payment">Payment Method</label>
+                <select id="payment" name="payment">
+                  <option>Mobile Money (M-Pesa / Tigo Pesa / Airtel Money)</option>
+                  <option>Cash on Delivery</option>
+                  <option>Card Payment</option>
+                </select>
+              </div>
+            </div>
+            <div style="margin-top:16px;">
+              <label for="notes">Order Notes (optional)</label>
+              <textarea id="notes" name="notes" placeholder="Delivery instructions, gift note, etc."></textarea>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: sticky order summary -->
+        <div>
+          <div class="order-summary">
+            <h3>Order Summary</h3>
+            <div id="summary-lines" class="summary-lines">
+              <p class="summary-empty">No items selected yet — add gear on the left.</p>
+            </div>
+            <div class="summary-total-row">
+              <span>Subtotal</span>
+              <span id="summary-subtotal">0 TZS</span>
+            </div>
+            <div class="summary-total-row muted">
+              <span>Delivery</span>
+              <span>Calculated at confirmation</span>
+            </div>
+            <div class="summary-total-row grand">
+              <span>Total</span>
+              <span id="summary-total">0 TZS</span>
+            </div>
+            <button type="submit" class="btn" style="width:100%; border:none; cursor:pointer; text-align:center;">Confirm Order</button>
+            <p id="order-status" style="font-size:0.85rem; margin-top:12px; text-align:center;"></p>
+          </div>
+        </div>
+
+      </div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">BUJAH</div>
+        <p style="font-size:0.9rem; max-width:32ch; color:var(--gray);">Precision gaming accessories built for players who compete.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="order.html">Order</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li>support@bujahgmail.com</li>
+          <li>+255 678 504 888</li>
+          <li>Arusha, Tanzania</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 BUJAH. All rights reserved.</span>
+      <span>Gear up. Level up.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/order.js"></script>
+</body>
+</html>
